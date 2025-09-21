@@ -1,0 +1,14 @@
+C:\Users\jenix\source\repos\HomeWork\Mini-Aventures\bin\Debug\net8.0\Mini-Aventures.exe
+C:\Users\jenix\source\repos\HomeWork\Mini-Aventures\bin\Debug\net8.0\Mini-Aventures.dll
+C:\Users\jenix\source\repos\HomeWork\Mini-Aventures\obj\Debug\net8.0\Mini-Aventures.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jenix\source\repos\HomeWork\Mini-Aventures\obj\Debug\net8.0\Mini-Aventures.AssemblyInfoInputs.cache
+C:\Users\jenix\source\repos\HomeWork\Mini-Aventures\obj\Debug\net8.0\Mini-Aventures.AssemblyInfo.cs
+C:\Users\jenix\source\repos\HomeWork\Mini-Aventures\obj\Debug\net8.0\Mini-Aventures.csproj.CoreCompileInputs.cache
+C:\Users\jenix\source\repos\HomeWork\Mini-Aventures\obj\Debug\net8.0\Mini-Aventures.dll
+C:\Users\jenix\source\repos\HomeWork\Mini-Aventures\obj\Debug\net8.0\refint\Mini-Aventures.dll
+C:\Users\jenix\source\repos\HomeWork\Mini-Aventures\obj\Debug\net8.0\Mini-Aventures.pdb
+C:\Users\jenix\source\repos\homework\Mini-Aventures\bin\Debug\net8.0\Mini-Aventures.deps.json
+C:\Users\jenix\source\repos\homework\Mini-Aventures\bin\Debug\net8.0\Mini-Aventures.runtimeconfig.json
+C:\Users\jenix\source\repos\homework\Mini-Aventures\bin\Debug\net8.0\Mini-Aventures.pdb
+C:\Users\jenix\source\repos\homework\Mini-Aventures\obj\Debug\net8.0\Mini-Aventures.genruntimeconfig.cache
+C:\Users\jenix\source\repos\homework\Mini-Aventures\obj\Debug\net8.0\ref\Mini-Aventures.dll
